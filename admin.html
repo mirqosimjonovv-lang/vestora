@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VESTORA — Admin panel</title>
+<link rel="stylesheet" href="admin.css">
+<script src="admin-panel.js" defer></script>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="index.html">VESTORA</a>
+  <p class="caption">BOSHQARUV PANELI</p>
+  <nav id="navigation" aria-label="Admin bo‘limlari">
+    <button data-page="dashboard">Bosh sahifa</button>
+    <button data-page="orders">Buyurtmalar</button>
+    <button data-page="customers">Mijozlar</button>
+    <button data-page="products">Mahsulotlar</button>
+    <button data-page="reports">Hisobotlar</button>
+    <button data-page="settings">Sozlamalar</button>
+  </nav>
+  <a class="back" href="index.html">← Do‘konga qaytish</a>
+</aside>
+<main>
+  <div class="top"><div><div class="eyebrow">VESTORA ADMIN</div><h1 id="pageTitle">Bosh sahifa</h1></div><span class="demo">Mahalliy namoyish</span></div>
+  <div id="content"></div>
+</main>
+<dialog id="detailDialog"><div id="detailBody"></div><button id="closeDetail" class="secondary">Yopish</button></dialog>
+<div id="message" role="status"></div>
+</body>
+</html>
